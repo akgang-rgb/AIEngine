@@ -107,4 +107,4 @@ For a different protocol, pass an adapter through `createAIEngine({ providers: {
 
 ## Project status
 
-AIEngine extracts shared functionality from ARCH3 and Not a translator. Integration into the original applications remains pending. App-specific features, including the ARCH3 consent and spending policies, OpenRouter OAuth, and existing backup flows, remain in their respective apps. AIEngine supports OpenRouter API keys. Tests simulate responses from all six providers.
+AIEngine extracts shared functionality from ARCH3 and Not a translator. AIEngine supports OpenRouter API keys. Tests simulate responses from all six providers.
